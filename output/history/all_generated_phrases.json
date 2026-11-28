@@ -7888,7 +7888,28 @@
       "transliteration": "Chikka daye doḍḍa badalāvaṇe taralide.",
       "category": "Kindness",
       "generated_at": "2026-11-28T11:14:36.695806"
+    },
+    {
+      "english": "I need help urgently, something is wrong.",
+      "kannada": "ನನಗೆ ತಕ್ಷಣ ಸಹಾಯ ಬೇಕು, ಏನೋ ತಪ್ಪಾಗಿದೆ.",
+      "transliteration": "Nanage takshana sahaya beku, eno tappagide",
+      "category": "Emergency",
+      "generated_at": "2026-11-28T17:57:51.450986"
+    },
+    {
+      "english": "Please stay with me, I’m scared.",
+      "kannada": "ದಯವಿಟ್ಟು ನನ್ನ ಜೊತೆಯಲ್ಲಿರಿ, ನನಗೆ ಭಯವಾಗಿದೆ.",
+      "transliteration": "Dayavittu nanna jote yalliri, nanage bhayavagide",
+      "category": "Emergency",
+      "generated_at": "2026-11-28T17:57:51.450997"
+    },
+    {
+      "english": "I’m having trouble breathing, please respond.",
+      "kannada": "ನನಗೆ ಉಸಿರಾಟ ಕಷ್ಟವಾಗಿದೆ, ದಯವಿಟ್ಟು ಪ್ರತಿಕ್ರಿಯಿಸಿ.",
+      "transliteration": "Nanage usirat kashṭavagide, dayavittu pratikriyisi",
+      "category": "Emergency",
+      "generated_at": "2026-11-28T17:57:51.450998"
     }
   ],
-  "last_updated": "2026-11-28T11:14:36.695807"
+  "last_updated": "2026-11-28T17:57:51.451000"
 }
