@@ -8056,7 +8056,28 @@
       "transliteration": "Shubha sanje, hegiddeeri?",
       "category": "Strength",
       "generated_at": "2026-12-01T10:38:06.502160"
+    },
+    {
+      "english": "Hello there, how are things today?",
+      "kannada": "ನಮಸ್ಕಾರ, ಇಂದು ಹೇಗಿದೆ ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿ?",
+      "transliteration": "Namaskāra, indu hēgidē nimma paristhiti?",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:15:10.911211"
+    },
+    {
+      "english": "Hi, hope you’re having a good one.",
+      "kannada": "ಹಾಯ್, ನೀವು ಚೆನ್ನಾಗಿ ದಿನ ಕಳೆಯುತ್ತಿದ್ದೀರಿ ಎಂದು ಆಶೆ.",
+      "transliteration": "Hāy, nīvu chennāgi dina kaḷeyuttiddīri endu āśe",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:15:10.911224"
+    },
+    {
+      "english": "Good morning, hope your day starts well.",
+      "kannada": "ಶುಭೋದಯ, ನಿಮ್ಮ ದಿನ ಚೆನ್ನಾಗಿ ಆರಂಭವಾಗಲಿ.",
+      "transliteration": "śubhodaya, nimma dina chennāgi ārambhavāgal-i",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T20:15:10.911225"
     }
   ],
-  "last_updated": "2026-12-01T10:38:06.502162"
+  "last_updated": "2026-12-01T20:15:10.911227"
 }
