@@ -8035,7 +8035,28 @@
       "transliteration": "Ida jothe iddru, kayuvudu sahaya maaduthe",
       "category": "Patience",
       "generated_at": "2026-11-30T23:08:00.236666"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "kannada": "ನಮಸ್ಕಾರ, ನಿಮ್ಮೊಂದಿಗೆ ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಗಿದೆ.",
+      "transliteration": "Namaskaara, nimmondige bhetiyaagi santoshaagaide.",
+      "category": "Strength",
+      "generated_at": "2026-12-01T10:38:06.502145"
+    },
+    {
+      "english": "Good morning!",
+      "kannada": "ಶುಭೋದಯ!",
+      "transliteration": "Shubhodaya!",
+      "category": "Strength",
+      "generated_at": "2026-12-01T10:38:06.502159"
+    },
+    {
+      "english": "Good evening, how are you?",
+      "kannada": "ಶುಭ ಸಂಜೆ, ಹೇಗಿದ್ದೀರಿ?",
+      "transliteration": "Shubha sanje, hegiddeeri?",
+      "category": "Strength",
+      "generated_at": "2026-12-01T10:38:06.502160"
     }
   ],
-  "last_updated": "2026-11-30T23:08:00.236668"
+  "last_updated": "2026-12-01T10:38:06.502162"
 }
