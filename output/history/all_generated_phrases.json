@@ -8077,7 +8077,28 @@
       "transliteration": "śubhodaya, nimma dina chennāgi ārambhavāgal-i",
       "category": "Greetings",
       "generated_at": "2026-12-01T20:15:10.911225"
+    },
+    {
+      "english": "Quiet your mind, hear your breath.",
+      "kannada": "ನಿನ್ನ ಮನಸ್ಸನ್ನು ಶಾಂತಗೊಳಿಸಿ, ನಿನ್ನ ಉಸಿರನ್ನು ಕೇಳು.",
+      "transliteration": "Ninna manassannu shantagolis i, ninna usirannu kel u.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T07:35:55.807943"
+    },
+    {
+      "english": "Check in, what are you feeling?",
+      "kannada": "ಒಂದು ಕ್ಷಣ ತಪಾಸಿಸಿ, ನೀನು ಏನು ಅನುಭವಿಸುತ್ತಿದ್ದೀ?",
+      "transliteration": "Ondu kshana tapasisi, ninu yenu anubhavisuttiddiya?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T07:35:55.807956"
+    },
+    {
+      "english": "Relax your grip, let muscles ease.",
+      "kannada": "ನಿನ್ನ ಹಿಡಿತ ಸಡಿಲಿಸಿ, ಸ್ನಾಯುಗಳು ಸಡಿಲವಾಗಲಿ.",
+      "transliteration": "Ninna hidi t sadilis i, snaayugal u sadilavagal i.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T07:35:55.807958"
     }
   ],
-  "last_updated": "2026-12-01T20:15:10.911227"
+  "last_updated": "2026-12-02T07:35:55.807959"
 }
