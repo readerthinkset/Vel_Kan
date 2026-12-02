@@ -8098,7 +8098,28 @@
       "transliteration": "Ninna hidi t sadilis i, snaayugal u sadilavagal i.",
       "category": "Mindfulness",
       "generated_at": "2026-12-02T07:35:55.807958"
+    },
+    {
+      "english": "I want to help others, daily.",
+      "kannada": "ನಾನು ಇತರರಿಗೆ ಸಹಾಯ ಮಾಡಬೇಕು, ಪ್ರತಿದಿನ.",
+      "transliteration": "Nan_u itarige sahaya maadabēku, pratidina.",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T17:22:37.673509"
+    },
+    {
+      "english": "I speak, but I stay respectful.",
+      "kannada": "ನಾನು ಮಾತನಾಡುತ್ತೇನೆ, ಆದರೆ ಗೌರವದಿಂದ.",
+      "transliteration": "Naanu maathaaduttēne, aadare gauravadingda.",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T17:22:37.673523"
+    },
+    {
+      "english": "I learn new words, and use them.",
+      "kannada": "ಹೊಸ ಪದಗಳನ್ನು ಕಲಿಯುತ್ತೇನೆ, ಬಳಸುತ್ತೇನೆ.",
+      "transliteration": "Hosa padagaḷannu kaliyuttēne, baḷasuttēne.",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T17:22:37.673524"
     }
   ],
-  "last_updated": "2026-12-02T07:35:55.807959"
+  "last_updated": "2026-12-02T17:22:37.673526"
 }
