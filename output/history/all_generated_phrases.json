@@ -8140,7 +8140,28 @@
       "transliteration": "Matte aayke maaduva hakkku nimmallide.",
       "category": "Hope",
       "generated_at": "2026-12-03T01:25:27.345761"
+    },
+    {
+      "english": "What time is it exactly, please?",
+      "kannada": "ದಯವಿಟ್ಟು ನಿಖರವಾಗಿ ಎಷ್ಟು ಗಂಟೆ ಆಯಿತು?",
+      "transliteration": "Dayavittu nikhara-vāgi eṣṭu gaṇṭe āyitu?",
+      "category": "Time",
+      "generated_at": "2026-12-03T12:19:00.676844"
+    },
+    {
+      "english": "Can you tell me the time now?",
+      "kannada": "ಈಗ ಸಮಯ ಹೇಳ್ತೀರಾ?",
+      "transliteration": "Īga samaya hēḷtīrā?",
+      "category": "Time",
+      "generated_at": "2026-12-03T12:19:00.676859"
+    },
+    {
+      "english": "Is it morning or afternoon now?",
+      "kannada": "ಈಗ ಬೆಳಿಗ್ಗೆನಾ ಅಥವಾ ಮಧ್ಯಾಹ್ನನಾ?",
+      "transliteration": "Īga bēḷಿಗ್ಗēnā athavā madhyāhnanā?",
+      "category": "Time",
+      "generated_at": "2026-12-03T12:19:00.676860"
     }
   ],
-  "last_updated": "2026-12-03T01:25:27.345765"
+  "last_updated": "2026-12-03T12:19:00.676862"
 }
