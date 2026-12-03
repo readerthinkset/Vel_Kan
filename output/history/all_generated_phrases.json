@@ -8161,7 +8161,28 @@
       "transliteration": "Īga bēḷಿಗ್ಗēnā athavā madhyāhnanā?",
       "category": "Time",
       "generated_at": "2026-12-03T12:19:00.676860"
+    },
+    {
+      "english": "I’m sorry, I didn’t mean that.",
+      "kannada": "ನಾನು ಕ್ಷಮಿಸಿ, ನನ್ನ ಉದ್ದೇಶ ಹಾಗಿರಲಿಲ್ಲ.",
+      "transliteration": "Nānu kshamisi, nanna uddēsha hāgiralilla.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T21:29:01.855575"
+    },
+    {
+      "english": "Please forgive me, I was careless.",
+      "kannada": "ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ, ನಾನು ಅಲಕ್ಷ್ಯವಾಗಿದ್ದೆ.",
+      "transliteration": "Dayavittu kshamisi, nānu alakshyavāgiddē.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T21:29:01.855591"
+    },
+    {
+      "english": "I hear you, I’m letting this go.",
+      "kannada": "ನೀನು ಹೇಳಿದ್ದು ಅರ್ಥವಾಗಿದೆ, ನಾನು ಬಿಡುತ್ತೇನೆ.",
+      "transliteration": "Nīnu hēḷidddu arthavāgide, nānu biḍuttēne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T21:29:01.855592"
     }
   ],
-  "last_updated": "2026-12-03T12:19:00.676862"
+  "last_updated": "2026-12-03T21:29:01.855594"
 }
