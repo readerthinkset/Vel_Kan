@@ -8203,7 +8203,28 @@
       "transliteration": "Sikkibiddare, ondu viraama maadi, munduvarisi.",
       "category": "Growth",
       "generated_at": "2026-12-04T03:48:05.879618"
+    },
+    {
+      "english": "Do you have masala dosa available, today?",
+      "kannada": "ಇಂದು ಮಸಾಲಾ ದೋಸೆ ಇದೆಯಾ?",
+      "transliteration": "Indu masala dose ideya?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T11:00:37.692466"
+    },
+    {
+      "english": "Is the vada crispy, or soft?",
+      "kannada": "ವಾದಾ ಕರಕರೆ, ಅಥವಾ ಮೃದುವಾಗಿದೆಯಾ?",
+      "transliteration": "Vadaa karakare, athava mruduvagideya?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T11:00:37.692478"
+    },
+    {
+      "english": "Can I try a mango lassi?",
+      "kannada": "ನಾನು ಮಾವಿನ ಲಸ್ಸಿ ಪ್ರಯತ್ನಿಸಬಹುದಾ?",
+      "transliteration": "Nanu maanina lassi prayatnisabahuda?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T11:00:37.692480"
     }
   ],
-  "last_updated": "2026-12-04T03:48:05.879619"
+  "last_updated": "2026-12-04T11:00:37.692482"
 }
