@@ -8266,7 +8266,28 @@
       "transliteration": "Bhujagalannu kelage bidi, saamaanyavaagi usiraadi.",
       "category": "Balance",
       "generated_at": "2026-12-05T03:32:11.755804"
+    },
+    {
+      "english": "Where is the nearest metro entrance?",
+      "kannada": "ಅತ್ತಿರದ ಮೆಟ್ರೋ ಪ್ರವೇಶ ದಾರಿ ಎಲ್ಲಿದೆ?",
+      "transliteration": "At'tirada metro pravēsha dari ellide?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T11:24:46.014142"
+    },
+    {
+      "english": "I’m meeting my friend, is it here?",
+      "kannada": "ನಾನು ಸ್ನೇಹಿತನನ್ನು ಭೇಟಿಯಾಗಬೇಕು, ಇಲ್ಲಿನಾ?",
+      "transliteration": "Naanu snehitannanu bēṭeyaagabēku, illīnā?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T11:24:46.014157"
+    },
+    {
+      "english": "Can you point me to the hotel?",
+      "kannada": "ದಯವಿಟ್ಟು ಹೋಟೆಲ್ ಕಡೆ ತೋರಿಸೋಣಾ?",
+      "transliteration": "Dayavittu hōṭeḷ kaḍe tōrisoṇā?",
+      "category": "Travel",
+      "generated_at": "2026-12-05T11:24:46.014158"
     }
   ],
-  "last_updated": "2026-12-05T03:32:11.755806"
+  "last_updated": "2026-12-05T11:24:46.014160"
 }
