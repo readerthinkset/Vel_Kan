@@ -8329,7 +8329,28 @@
       "transliteration": "Nimma manasu shāntavāgi, sthiravāgirli",
       "category": "Positive Life",
       "generated_at": "2026-12-06T03:09:13.024940"
+    },
+    {
+      "english": "I'm just browsing, thank you.",
+      "kannada": "ನಾನು ಕೇವಲ ನೋಡ್ತಿದ್ದೇನೆ, ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "ನಾನು ಕೇವಲ ನೋಡ್ತಿದ್ದೇನೆ, ಧನ್ಯವಾದಗಳು.",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T11:15:55.912162"
+    },
+    {
+      "english": "Where can I find the cash desk?",
+      "kannada": "ನಾನು ನಗದು ಕೌಂಟರ್ ಎಲ್ಲಿದೆ?",
+      "transliteration": "ನಾನು ನಗದು ಕೌಂಟರ್ ಎಲ್ಲಿದೆ?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T11:15:55.912178"
+    },
+    {
+      "english": "Do you accept card payments here?",
+      "kannada": "ಇಲ್ಲಿ ಕಾರ್ಡ್ ಮೂಲಕ ಪಾವತಿ ಮಾಡಬಹುದಾ?",
+      "transliteration": "ಇಲ್ಲಿ ಕಾರ್ಡ್ ಮೂಲಕ ಪಾವತಿ ಮಾಡಬಹುದಾ?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T11:15:55.912181"
     }
   ],
-  "last_updated": "2026-12-06T03:09:13.024941"
+  "last_updated": "2026-12-06T11:15:55.912183"
 }
