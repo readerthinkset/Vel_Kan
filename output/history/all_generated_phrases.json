@@ -8350,7 +8350,28 @@
       "transliteration": "ಇಲ್ಲಿ ಕಾರ್ಡ್ ಮೂಲಕ ಪಾವತಿ ಮಾಡಬಹುದಾ?",
       "category": "Shopping",
       "generated_at": "2026-12-06T11:15:55.912181"
+    },
+    {
+      "english": "Thanks for your help, I really mean it.",
+      "kannada": "ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು, ನಿಜವಾಗಿಯೂ ಅರ್ಥ ಇದೆ.",
+      "transliteration": "Nimma sahaayakke dhanyavaadagaḷu, nijavaagi atha ide.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T18:32:55.578642"
+    },
+    {
+      "english": "I appreciate you, and I feel lighter.",
+      "kannada": "ನಾನು ನಿಮಗೆ ಕೃತಜ್ಞನು, ನನಗೆ ಹಗುರವಾಗಿದೆ.",
+      "transliteration": "Naanu nimage kr̥tajñanu, nanage hagura.vaagide.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T18:32:55.578654"
+    },
+    {
+      "english": "Thank you for the support, today and always.",
+      "kannada": "ಇಂದಿಗೂ, ಯಾವಾಗಲೂ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕೆ ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "Indigoo, yaavagalu nimma bembalakke dhanyavaadagaḷu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T18:32:55.578659"
     }
   ],
-  "last_updated": "2026-12-06T11:15:55.912183"
+  "last_updated": "2026-12-06T18:32:55.578661"
 }
