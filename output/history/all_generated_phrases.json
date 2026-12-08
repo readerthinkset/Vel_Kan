@@ -8476,7 +8476,28 @@
       "transliteration": "Oḷḷeya praśnegaḷu oḷḷeya uttaragaḷannu tereyuttave.",
       "category": "Wisdom",
       "generated_at": "2026-12-08T13:51:45.211852"
+    },
+    {
+      "english": "Yes, I understand now.",
+      "kannada": "ಹೌದು, ಈಗ ನನಗೆ ಅರ್ಥವಾಗಿದೆ.",
+      "transliteration": "Houdu, īga nanage arthavāgide.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T21:46:33.632454"
+    },
+    {
+      "english": "No worries, it’s okay.",
+      "kannada": "ಸರಿ, ಚಿಂತಿಸಬೇಡಿ.",
+      "transliteration": "Sari, chintisabēḍi.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T21:46:33.632470"
+    },
+    {
+      "english": "Please write that down.",
+      "kannada": "ದಯವಿಟ್ಟು ಇದನ್ನು ಬರೆಯಿರಿ.",
+      "transliteration": "Dayavittu idannu bāyarīri.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T21:46:33.632472"
     }
   ],
-  "last_updated": "2026-12-08T13:51:45.211853"
+  "last_updated": "2026-12-08T21:46:33.632474"
 }
