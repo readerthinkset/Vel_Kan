@@ -8602,7 +8602,28 @@
       "transliteration": "Ninage oḷḷeyadu mattu nagu barali.",
       "category": "Happiness",
       "generated_at": "2026-12-10T17:43:10.828092"
+    },
+    {
+      "english": "My mother, come sit with us, please.",
+      "kannada": "ಅಮ್ಮಾ, ದಯವಿಟ್ಟು ನಮ್ಮ ಜೊತೆ ಕುಳಿತುಕೋ.",
+      "transliteration": "Ammaa, dayavittu namma jote kulituko",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T03:03:24.074711"
+    },
+    {
+      "english": "Dad, are you home right now?",
+      "kannada": "ಅಪ್ಪ, ಈಗ ಮನೆಗೆ ಬಂದಿದ್ದೀಯಾ?",
+      "transliteration": "Appa, iga manege bandiddiyaa",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T03:03:24.074726"
+    },
+    {
+      "english": "My sister, can you help me study?",
+      "kannada": "ಅಕ್ಕಾ, ನನ್ನ ಓದುಗೆ ಸಹಾಯ ಮಾಡ್ತೀಯಾ?",
+      "transliteration": "Akkaa, nanna oduge sahaaya maadttiyaa",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T03:03:24.074727"
     }
   ],
-  "last_updated": "2026-12-10T17:43:10.828095"
+  "last_updated": "2026-12-11T03:03:24.074729"
 }
