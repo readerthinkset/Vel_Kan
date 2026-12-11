@@ -8623,7 +8623,28 @@
       "transliteration": "Akkaa, nanna oduge sahaaya maadttiyaa",
       "category": "Family Terms",
       "generated_at": "2026-12-11T03:03:24.074727"
+    },
+    {
+      "english": "Hi, hope you're doing great today.",
+      "kannada": "ಹಾಯ್, ಇಂದು ನೀನು ಚೆನ್ನಾಗಿದ್ದೀಯಾ ಎಂದು ಆಶಿಸುತ್ತೇನೆ.",
+      "transliteration": "Haa, indhu neenu chennagiddiya endu aashisuttene.",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:31:30.256523"
+    },
+    {
+      "english": "Hello! How’s everything with you today?",
+      "kannada": "ನಮಸ್ಕಾರ! ಇಂದು ನಿನಗೆ ಎಲ್ಲವೂ ಹೇಗಿದೆ?",
+      "transliteration": "Namaskāra! Indhu ninage ellavu hegidhe?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:31:30.256534"
+    },
+    {
+      "english": "Good morning, have a smooth start.",
+      "kannada": "ಶುಭೋದಯ, ನಿನ್ನ ದಿನ ಸುಗಮವಾಗಿರಲಿ.",
+      "transliteration": "Shubhodaya, ninna dina sugamaagirali.",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T11:31:30.256535"
     }
   ],
-  "last_updated": "2026-12-11T03:03:24.074729"
+  "last_updated": "2026-12-11T11:31:30.256537"
 }
