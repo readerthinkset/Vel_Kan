@@ -8644,7 +8644,28 @@
       "transliteration": "Shubhodaya, ninna dina sugamaagirali.",
       "category": "Greetings",
       "generated_at": "2026-12-11T11:31:30.256535"
+    },
+    {
+      "english": "Someone call the police, right away.",
+      "kannada": "ಯಾರಾದರೂ ದಯವಿಟ್ಟು ಪೊಲೀಸ್‌ಗೆ ಕರೆ ಮಾಡಿ.",
+      "transliteration": "Yaaradaru dayavittu police-ge kare maadi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-11T18:55:24.243609"
+    },
+    {
+      "english": "I’m choking, please help me now.",
+      "kannada": "ನಾನು ಉಸಿರುಗಟ್ಟಿ ಬರುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಸಹಾಯ ಮಾಡಿ.",
+      "transliteration": "Naanu usirugatti baruttide, dayavittu sahaaya maadi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-11T18:55:24.243620"
+    },
+    {
+      "english": "I think I have a stroke.",
+      "kannada": "ನನಗೆ ಸ್ಟ್ರೋಕ್ ಆಗುತ್ತಿರಬಹುದು, ದಯವಿಟ್ಟು ಗಮನಿಸಿ.",
+      "transliteration": "Nanage stroke aagutirabahudu, dayavittu gamanisi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-11T18:55:24.243621"
     }
   ],
-  "last_updated": "2026-12-11T11:31:30.256537"
+  "last_updated": "2026-12-11T18:55:24.243623"
 }
