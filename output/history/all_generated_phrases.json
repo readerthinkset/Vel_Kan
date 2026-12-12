@@ -8665,7 +8665,28 @@
       "transliteration": "Nanage stroke aagutirabahudu, dayavittu gamanisi.",
       "category": "Emergency",
       "generated_at": "2026-12-11T18:55:24.243621"
+    },
+    {
+      "english": "Use kind words, even when busy.",
+      "kannada": "ಬೇಗವಾಗಿದ್ದರೂ ಸಹ, ಸೌಮ್ಯವಾಗಿ ಮಾತನಾಡುತ್ತೇನೆ.",
+      "transliteration": "Beagavagiruttaroo saha, soumyavaagi maataladuttene.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T03:03:42.266963"
+    },
+    {
+      "english": "I stay calm, even with mistakes.",
+      "kannada": "ತಪ್ಪುಗಳಿದ್ದರೂ ನಾನು ಶಾಂತವಾಗಿರುತ್ತೇನೆ.",
+      "transliteration": "Tappugaliddaroo naanu shantavaagiruttini.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T03:03:42.266978"
+    },
+    {
+      "english": "I speak up, and keep improving.",
+      "kannada": "ನಾನು ಧೈರ್ಯದಿಂದ ಹೇಳುತ್ತೇನೆ, ಕಲಿಯುತ್ತಲೇ ಇರುತ್ತೇನೆ.",
+      "transliteration": "Naanu dhairyadinda heluttini, kaliyuttale iruttini.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T03:03:42.266980"
     }
   ],
-  "last_updated": "2026-12-11T18:55:24.243623"
+  "last_updated": "2026-12-12T03:03:42.266982"
 }
