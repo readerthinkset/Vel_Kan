@@ -8728,7 +8728,28 @@
       "transliteration": "Rātri iddāru kēḷikoṇḍiddakke dhanyavāda.",
       "category": "Friendship",
       "generated_at": "2026-12-12T17:36:20.789975"
+    },
+    {
+      "english": "What time is it, please?",
+      "kannada": "ದಯವಿಟ್ಟು ಈಗ ಎಷ್ಟು ಗಂಟೆಯಾಗಿದೆ?",
+      "transliteration": "Dayavittu eega eshtu ganteyagide?",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:49:30.870169"
+    },
+    {
+      "english": "Can I check the time quickly?",
+      "kannada": "ನಾನು ಸಮಯವನ್ನು ಚೆಕ್ ಮಾಡಬಹುದೇ?",
+      "transliteration": "Nanu samayavannu chek maadabahudē?",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:49:30.870182"
+    },
+    {
+      "english": "Is it nearly ten now?",
+      "kannada": "ಇಗೋ ಹತ್ತಕ್ಕೆ ಸ್ವಲ್ಪ ಹತ್ತಿರವಾಯಿತೇ?",
+      "transliteration": "Igo hattege swalpa hattiravayite?",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:49:30.870184"
     }
   ],
-  "last_updated": "2026-12-12T17:36:20.789976"
+  "last_updated": "2026-12-13T01:49:30.870185"
 }
