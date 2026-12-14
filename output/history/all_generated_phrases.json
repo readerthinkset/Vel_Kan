@@ -8833,7 +8833,28 @@
       "transliteration": "Idu nidhanaavagutte endu gotthu, munde hogi.",
       "category": "Patience",
       "generated_at": "2026-12-14T09:58:14.020951"
+    },
+    {
+      "english": "Right now, relax your face muscles.",
+      "kannada": "ಇದೀಗ, ನಿಮ್ಮ ಮುಖದ ಸ್ನಾಯುಗಳನ್ನು ಸಡಿಲಿಸಿ.",
+      "transliteration": "Idīga, nim’ma mughada snāyugaḷannu saḍilīsi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T18:21:40.408218"
+    },
+    {
+      "english": "Let your thoughts slow down a bit.",
+      "kannada": "ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಸ್ವಲ್ಪ ನಿಧಾನಗೊಳಿಸಿ.",
+      "transliteration": "Nim’ma ālochane-gaḷannu svalpa nidhānagoḷisi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T18:21:40.408232"
+    },
+    {
+      "english": "Feel your breath, without making it work.",
+      "kannada": "ನಿಮ್ಮ ಉಸಿರನ್ನು ಒತ್ತಾಯ ಮಾಡದೆ ಅನುಭವಿಸಿ.",
+      "transliteration": "Nim’ma usirannu otthāya māḍade anu bhavisī.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-14T18:21:40.408233"
     }
   ],
-  "last_updated": "2026-12-14T09:58:14.020956"
+  "last_updated": "2026-12-14T18:21:40.408235"
 }
