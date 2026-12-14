@@ -8812,7 +8812,28 @@
       "transliteration": "Nanna tappu oppikolluttēne, dayavittu kshamisi.",
       "category": "Forgiveness",
       "generated_at": "2026-12-14T01:34:56.882107"
+    },
+    {
+      "english": "Please wait, I’ll check now.",
+      "kannada": "ದಯವಿಟ್ಟು ಕಾಯಿರಿ, ನಾನು ಈಗ ಪರಿಶೀಲಿಸುತ್ತೇನೆ.",
+      "transliteration": "Dayavittu kaiyiri, naanu ipattu parishiilisuttene.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T09:58:14.020912"
+    },
+    {
+      "english": "Take your time, it’s almost ready.",
+      "kannada": "ನಿಮ್ಮ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಿ, ಇನ್ನೂ ಸಿದ್ಧವಾಗುತ್ತಿದೆ.",
+      "transliteration": "Nimma samaya tegedukolli, innoo siddhagutide.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T09:58:14.020928"
+    },
+    {
+      "english": "I know it’s slow, keep going.",
+      "kannada": "ಇದು ನಿಧಾನವಾಗುತ್ತದೆ ಎಂದು ಗೊತ್ತು, ಮುಂದೆ ಹೋಗಿ.",
+      "transliteration": "Idu nidhanaavagutte endu gotthu, munde hogi.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T09:58:14.020951"
     }
   ],
-  "last_updated": "2026-12-14T01:34:56.882109"
+  "last_updated": "2026-12-14T09:58:14.020956"
 }
