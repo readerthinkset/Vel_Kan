@@ -8875,7 +8875,28 @@
       "transliteration": "Omme usiru tegedu, munduvarisu",
       "category": "Perseverance",
       "generated_at": "2026-12-15T07:20:51.813412"
+    },
+    {
+      "english": "Nice work, you’re improving already.",
+      "kannada": "ಚೆನ್ನಾಗಿದೆ, ನೀನು ಈಗಾಗಲೇ ಸುಧಾರಿಸುತ್ತಿದ್ದೀಯ.",
+      "transliteration": "Chennagide, ninu yegāgale sudhārachutta iddīya",
+      "category": "Success",
+      "generated_at": "2026-12-15T16:00:32.934032"
+    },
+    {
+      "english": "That’s right, keep going with confidence.",
+      "kannada": "ಸರಿ, ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಮುಂದುವರಿಸು.",
+      "transliteration": "Sari, atmavishvāsa dinda munduvarisu",
+      "category": "Success",
+      "generated_at": "2026-12-15T16:00:32.934045"
+    },
+    {
+      "english": "Practice a bit more, then celebrate.",
+      "kannada": "ಸ್ವಲ್ಪ ಮತ್ತಷ್ಟು ಅಭ್ಯಾಸಮಾಡು, ನಂತರ ಹಬ್ಬಿಸು.",
+      "transliteration": "Svalpa mattashte abhyāsamādu, naṇtara habbis(u)",
+      "category": "Success",
+      "generated_at": "2026-12-15T16:00:32.934047"
     }
   ],
-  "last_updated": "2026-12-15T07:20:51.813414"
+  "last_updated": "2026-12-15T16:00:32.934049"
 }
