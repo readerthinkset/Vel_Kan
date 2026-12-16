@@ -8917,7 +8917,28 @@
       "transliteration": "Samatoolanakke gamanavannu nidhana vaagi hindirugisi",
       "category": "Balance",
       "generated_at": "2026-12-15T22:29:19.123928"
+    },
+    {
+      "english": "Where are the checkout counters, please?",
+      "kannada": "ದಯವಿಟ್ಟು ಚೆಕ್‌ಔಟ್ ಕೌಂಟರ್‌ಗಳು ಎಲ್ಲಿ?",
+      "transliteration": "Dayavittu chek-out counters yelli?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:40:28.293039"
+    },
+    {
+      "english": "I’m looking for fresh vegetables.",
+      "kannada": "ನಾನು ತಾಜಾ ತರಕಾರಿಗಳು ಹುಡುಕುತ್ತಿದ್ದೇನೆ.",
+      "transliteration": "Naanu taaja tarakaarigaLu hudukuttiddene.",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:40:28.293051"
+    },
+    {
+      "english": "Do you have this brand available?",
+      "kannada": "ಈ ಬ್ರ್ಯಾಂಡ್ ನಿಮಗಿದೆನಾ?",
+      "transliteration": "Ee brand nimage ide-na?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T04:40:28.293053"
     }
   ],
-  "last_updated": "2026-12-15T22:29:19.123930"
+  "last_updated": "2026-12-16T04:40:28.293055"
 }
