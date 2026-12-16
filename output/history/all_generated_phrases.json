@@ -8938,7 +8938,28 @@
       "transliteration": "Ee brand nimage ide-na?",
       "category": "Shopping",
       "generated_at": "2026-12-16T04:40:28.293053"
+    },
+    {
+      "english": "Thank you for your help today, truly.",
+      "kannada": "ಇಂದು ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ತುಂಬಾ ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "Indu nimma sahayakke tumba dhanyavada galu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T09:46:06.152430"
+    },
+    {
+      "english": "I really appreciate you, thank you.",
+      "kannada": "ನಿಜವಾಗಿಯೂ ನಿಮ್ಮನ್ನು ಮೆಚ್ಚುತ್ತೇನೆ, ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "Nijavagiye nimmannu mecchuttene, dhanyavada galu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T09:46:06.152446"
+    },
+    {
+      "english": "Thanks for being there for me.",
+      "kannada": "ನನ್ನ ಜೊತೆಯಲ್ಲಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "Nanna jote yalliddu dhanyavada galu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T09:46:06.152448"
     }
   ],
-  "last_updated": "2026-12-16T04:40:28.293055"
+  "last_updated": "2026-12-16T09:46:06.152450"
 }
