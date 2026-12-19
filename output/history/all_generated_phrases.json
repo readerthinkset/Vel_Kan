@@ -9169,7 +9169,28 @@
       "transliteration": "Nīvu suLabha vāgī uσιrāḍidare, santoṣha vāguttade.",
       "category": "Happiness",
       "generated_at": "2026-12-19T08:49:53.291764"
+    },
+    {
+      "english": "Where do I buy a day pass?",
+      "kannada": "ದಿನ ಪಾಸ್‌ ಅನ್ನು ಎಲ್ಲಿಂದ ಖರೀದಿಸಬಹುದು?",
+      "transliteration": "Dina pass-annu ellinda kharīdisabahudu?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T15:23:01.405890"
+    },
+    {
+      "english": "What time do you close, today?",
+      "kannada": "ಇಂದು ನೀವು ಯಾವ ಸಮಯಕ್ಕೆ ಮುಚ್ಚುತ್ತೀರಾ?",
+      "transliteration": "Indu nīvu yāva samayakke mucchuttīrā?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T15:23:01.405901"
+    },
+    {
+      "english": "Does this route go past the temple?",
+      "kannada": "ಈ ಮಾರ್ಗ ದೇವಸ್ಥಾನವನ್ನು ಹಾದು ಹೋಗುತ್ತದೆಯೇ?",
+      "transliteration": "ī mārgadēsthanavannu hādu hōgut̄tadēyā?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T15:23:01.405903"
     }
   ],
-  "last_updated": "2026-12-19T08:49:53.291765"
+  "last_updated": "2026-12-19T15:23:01.405905"
 }
