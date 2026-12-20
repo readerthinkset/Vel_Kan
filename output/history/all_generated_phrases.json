@@ -9211,7 +9211,28 @@
       "transliteration": "śubha madhyāhna, nimage nōḍalu kuśi.",
       "category": "Greetings",
       "generated_at": "2026-12-20T00:41:32.512258"
+    },
+    {
+      "english": "Please, take your time.",
+      "kannada": "ದಯವಿಟ್ಟು, ನಿಮ್ಮ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "transliteration": "Dayavittu, nimmma samaya tegedukolli.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T08:56:03.431028"
+    },
+    {
+      "english": "I’m okay, just a little tired.",
+      "kannada": "ನಾನು ಒಳ್ಳೆಯೇ, ಸ್ವಲ್ಪ ದಣಿದಿದ್ದೇನೆ.",
+      "transliteration": "Naanu olleyo, swalpa danididdene.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T08:56:03.431046"
+    },
+    {
+      "english": "What do you recommend here?",
+      "kannada": "ಇಲ್ಲಿ ನೀವು ಏನು ಶಿಫಾರಸು ಮಾಡುತ್ತೀರಾ?",
+      "transliteration": "Illi neevu yenu shifarasu maaduttiraa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T08:56:03.431049"
     }
   ],
-  "last_updated": "2026-12-20T00:41:32.512259"
+  "last_updated": "2026-12-20T08:56:03.431051"
 }
