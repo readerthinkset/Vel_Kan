@@ -9190,7 +9190,28 @@
       "transliteration": "ī mārgadēsthanavannu hādu hōgut̄tadēyā?",
       "category": "Travel",
       "generated_at": "2026-12-19T15:23:01.405903"
+    },
+    {
+      "english": "Hi there, welcome—how’s your day going?",
+      "kannada": "ನಮಸ್ಕಾರ, ಸ್ವಾಗತ, ನಿಮ್ಮ ದಿನ ಹೇಗಿದೆ?",
+      "transliteration": "Namaskāra, svāgata, nimma dina hēgide?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:41:32.512229"
+    },
+    {
+      "english": "Hello! Are you doing well today?",
+      "kannada": "ನಮಸ್ಕಾರ! ಇಂದು ನಿಮಗೆ ಚೆನ್ನಾಗಿದೆನಾ?",
+      "transliteration": "Namaskāra! Indu nimge chennāgide-nā?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:41:32.512257"
+    },
+    {
+      "english": "Good afternoon, glad to see you.",
+      "kannada": "ಶುಭ ಮಧ್ಯಾಹ್ನ, ನಿಮ್ಮನ್ನು ನೋಡಲು ಖುಷಿ.",
+      "transliteration": "śubha madhyāhna, nimage nōḍalu kuśi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:41:32.512258"
     }
   ],
-  "last_updated": "2026-12-19T15:23:01.405905"
+  "last_updated": "2026-12-20T00:41:32.512259"
 }
