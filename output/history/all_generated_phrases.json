@@ -9253,7 +9253,28 @@
       "transliteration": "Kashtavaagiddaroo naanu gaurava ayke maaduttēne.",
       "category": "Purpose",
       "generated_at": "2026-12-20T15:34:04.616071"
+    },
+    {
+      "english": "Bring one more spoon, please.",
+      "kannada": "ದಯವಿಟ್ಟು ಇನ್ನೊಂದು ಚಮಚ ತಂದುಕೊಡಿ.",
+      "transliteration": "Dayavittu innondu camacha tandukoḍi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T01:04:35.942739"
+    },
+    {
+      "english": "I’ll take two plates, please.",
+      "kannada": "ದಯವಿಟ್ಟು ಎರಡು ತಟ್ಟೆಗಳು ಕೊಡಿರಿ.",
+      "transliteration": "Dayavittu eraḍu taṭṭegaḷu koḍiri.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T01:04:35.942752"
+    },
+    {
+      "english": "Can I have three bottles of water?",
+      "kannada": "ನನಗೆ ಮೂರು ನೀರಿನ ಬಾಟಲಿ ಕೊಡಬಹುದಾ?",
+      "transliteration": "Nanage mūru nīrina baṭali koḍabahudā?",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T01:04:35.942753"
     }
   ],
-  "last_updated": "2026-12-20T15:34:04.616073"
+  "last_updated": "2026-12-21T01:04:35.942755"
 }
