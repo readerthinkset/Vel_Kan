@@ -9274,7 +9274,28 @@
       "transliteration": "Nanage mūru nīrina baṭali koḍabahudā?",
       "category": "Numbers",
       "generated_at": "2026-12-21T01:04:35.942753"
+    },
+    {
+      "english": "Maa, please pass me the water.",
+      "kannada": "ಅಮ್ಮ, ದಯವಿಟ್ಟು ನನಗೆ ನೀರು ಕೊಡಿ.",
+      "transliteration": "Amma, dayavittu nanage neeru kodi",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T09:57:54.843233"
+    },
+    {
+      "english": "Dad, can we talk for a minute?",
+      "kannada": "ಅಪ್ಪ, ಒಂದು ನಿಮಿಷ ಮಾತನಾಡಬಹುದಾ?",
+      "transliteration": "Appa, ondu nimisha maathanaadabahuda",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T09:57:54.843244"
+    },
+    {
+      "english": "Brother, please open the window.",
+      "kannada": "ಅಣ್ಣಾ, ದಯವಿಟ್ಟು ಕಿಟಕಿ ತೆಗೆಯಿರಿ.",
+      "transliteration": "Annaa, dayavittu kitaki tegeyiri",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T09:57:54.843246"
     }
   ],
-  "last_updated": "2026-12-21T01:04:35.942755"
+  "last_updated": "2026-12-21T09:57:54.843248"
 }
