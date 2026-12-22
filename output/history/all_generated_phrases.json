@@ -9337,7 +9337,28 @@
       "transliteration": "Nanage kr̥tajñate, ellavū chennāyitu",
       "category": "Joy",
       "generated_at": "2026-12-22T03:17:14.869132"
+    },
+    {
+      "english": "I’m sorry, I hurt your feelings.",
+      "kannada": "ನನ್ನ ಕ್ಷಮಿಸಿ, ನಾನು ನಿಮ್ಮ ಭಾವನೆಗಳಿಗೆ ನೋವು ಕೊಟ್ಟೆ.",
+      "transliteration": "Nanna kshamisi, nanu nimma bhaavanege novu kotte",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T09:45:00.823419"
+    },
+    {
+      "english": "Please forgive me, I’m truly sorry.",
+      "kannada": "ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ, ನಾನು ನಿಜಕ್ಕೂ ಕ್ಷಮೆಯಿಲ್ಲ.",
+      "transliteration": "Dayavittu kshamisi, nanu nijavoo kshameyilla",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T09:45:00.823431"
+    },
+    {
+      "english": "I messed up, can you forgive me?",
+      "kannada": "ನಾನು ತಪ್ಪು ಮಾಡಿದೆ, ನೀವು ಕ್ಷಮಿಸುತ್ತೀರಾ?",
+      "transliteration": "Nanu tappu maadide, nivu kshamisutteera",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T09:45:00.823433"
     }
   ],
-  "last_updated": "2026-12-22T03:17:14.869134"
+  "last_updated": "2026-12-22T09:45:00.823435"
 }
