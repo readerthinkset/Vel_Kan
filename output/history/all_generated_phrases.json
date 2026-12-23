@@ -9400,7 +9400,28 @@
       "transliteration": "Munde tallu, ondonde nimishadalli",
       "category": "Strength",
       "generated_at": "2026-12-23T02:05:20.166486"
+    },
+    {
+      "english": "Let your breath be easy and steady.",
+      "kannada": "ನಿಮ್ಮ ಉಸಿರನ್ನು ಸುಲಭವಾಗಿ, ಸ್ಥಿರವಾಗಿ ಇರಿ.",
+      "transliteration": "Nimma usirannu sulabhavagi, sthiravagi iri",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:26:30.467877"
+    },
+    {
+      "english": "Relax, and soften your eyes a bit.",
+      "kannada": "ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ, ಕಣ್ಣು ಮೃದುವಾಗಲಿ.",
+      "transliteration": "Swalpa vishranti tegedukolli, kannu mridu agali",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:26:30.467888"
+    },
+    {
+      "english": "Notice sounds, without chasing them.",
+      "kannada": "ಶಬ್ದಗಳನ್ನು ಗಮನಿಸಿ, ಹಿಂಬಾಲಿಸದೆ ಬಿಡಿ.",
+      "transliteration": "ShabdagaLannu gamanisi, hinbalasadde bidi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-23T09:26:30.467890"
     }
   ],
-  "last_updated": "2026-12-23T02:05:20.166490"
+  "last_updated": "2026-12-23T09:26:30.467891"
 }
