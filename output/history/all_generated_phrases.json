@@ -9421,7 +9421,28 @@
       "transliteration": "ShabdagaLannu gamanisi, hinbalasadde bidi",
       "category": "Mindfulness",
       "generated_at": "2026-12-23T09:26:30.467890"
+    },
+    {
+      "english": "Help me, I’m in danger.",
+      "kannada": "ನನ್ನನ್ನು ಕಾಪಾಡಿ, ನನಗೆ ಅಪಾಯವಾಗಿದೆ.",
+      "transliteration": "Nannannu kaapāḍi, nanage apāyavāgide.",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T17:01:34.510497"
+    },
+    {
+      "english": "Can you call emergency services?",
+      "kannada": "ನೀವು ತುರ್ತು ಸೇವೆಗೆ ಕರೆ ಮಾಡ್ತೀರಾ?",
+      "transliteration": "Nēvu turṭu sevege kare māḍtīrā?",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T17:01:34.510512"
+    },
+    {
+      "english": "Please call the police now.",
+      "kannada": "ದಯವಿಟ್ಟು ಈಗಲೇ ಪೊಲೀಸ್‌ಗೆ ಕರೆ ಮಾಡಿ.",
+      "transliteration": "Dayaviṭṭu īgalē pōlīs-ge kare māḍi.",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T17:01:34.510514"
     }
   ],
-  "last_updated": "2026-12-23T09:26:30.467891"
+  "last_updated": "2026-12-23T17:01:34.510516"
 }
