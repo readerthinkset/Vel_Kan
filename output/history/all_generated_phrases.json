@@ -9442,7 +9442,28 @@
       "transliteration": "Dayaviṭṭu īgalē pōlīs-ge kare māḍi.",
       "category": "Emergency",
       "generated_at": "2026-12-23T17:01:34.510514"
+    },
+    {
+      "english": "Wait, it takes a moment.",
+      "kannada": "ಕಾದಿರಿ, ಸ್ವಲ್ಪ ಸಮಯ ಬೇಕು.",
+      "transliteration": "Kaadiri, swalpa samaya beku",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:22:28.801119"
+    },
+    {
+      "english": "Give it time, then decide.",
+      "kannada": "ಸಮಯ ನೀಡಿ, ನಂತರ ತೀರ್ಮಾನಿಸಿ.",
+      "transliteration": "Samaya nidi, nanthara teermaanisi",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:22:28.801131"
+    },
+    {
+      "english": "Breathe, relax, and keep going.",
+      "kannada": "ಉಸಿರು ಬಿಡಿ, ಆರಾಮ ಮಾಡಿ, ಮುಂದುವರಿಯಿರಿ.",
+      "transliteration": "Usiru bidi, aaroma maadi, munduvariyiri",
+      "category": "Patience",
+      "generated_at": "2026-12-24T02:22:28.801132"
     }
   ],
-  "last_updated": "2026-12-23T17:01:34.510516"
+  "last_updated": "2026-12-24T02:22:28.801135"
 }
