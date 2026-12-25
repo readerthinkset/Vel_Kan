@@ -9526,7 +9526,28 @@
       "transliteration": "Idu yava samayakke aarambha aaguttade?",
       "category": "Time",
       "generated_at": "2026-12-25T02:21:44.513040"
+    },
+    {
+      "english": "I’m looking for a gift, please.",
+      "kannada": "ನನಗೆ ಉಡುಗೊರೆ ಬೇಕು, ದಯವಿಟ್ಟು.",
+      "transliteration": "Nanage udgōre beku, dayavittu.",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T09:45:01.748272"
+    },
+    {
+      "english": "Do you have it in white?",
+      "kannada": "ಇದನ್ನು ಬಿಳಿ ಬಣ್ಣದಲ್ಲಿ ಕೊಡುತ್ತೀರಾ?",
+      "transliteration": "Idannu bili baṇṇadalli koḍuttīrā?",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T09:45:01.748282"
+    },
+    {
+      "english": "Is there a discount today?",
+      "kannada": "ಇಂದು ರಿಯಾಯಿತಿ ಇದೆಯಾ?",
+      "transliteration": "Indu rayāyiti ideyā?",
+      "category": "Shopping",
+      "generated_at": "2026-12-25T09:45:01.748283"
     }
   ],
-  "last_updated": "2026-12-25T02:21:44.513042"
+  "last_updated": "2026-12-25T09:45:01.748284"
 }
