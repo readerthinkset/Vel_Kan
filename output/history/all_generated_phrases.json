@@ -9505,7 +9505,28 @@
       "transliteration": "Gaman kēndrekrisi, ondu kelas mātra.",
       "category": "Perseverance",
       "generated_at": "2026-12-24T17:01:58.789890"
+    },
+    {
+      "english": "How late am I for my meeting?",
+      "kannada": "ನನ್ನ ಸಭೆಗೆ ನಾನು ಎಷ್ಟು ತಡ?",
+      "transliteration": "Nanna sabhege naanu eshtu tada?",
+      "category": "Time",
+      "generated_at": "2026-12-25T02:21:44.513027"
+    },
+    {
+      "english": "Is it still morning where you are?",
+      "kannada": "ನೀವು ಇರುವಲ್ಲಿ ಇನ್ನೂ ಬೆಳಿಗ್ಗೆಯೇ?",
+      "transliteration": "Neevu iruva dalli innoo beliggiye?",
+      "category": "Time",
+      "generated_at": "2026-12-25T02:21:44.513038"
+    },
+    {
+      "english": "What time will it start?",
+      "kannada": "ಇದು ಯಾವ ಸಮಯಕ್ಕೆ ಆರಂಭ ಆಗುತ್ತದೆ?",
+      "transliteration": "Idu yava samayakke aarambha aaguttade?",
+      "category": "Time",
+      "generated_at": "2026-12-25T02:21:44.513040"
     }
   ],
-  "last_updated": "2026-12-24T17:01:58.789893"
+  "last_updated": "2026-12-25T02:21:44.513042"
 }
