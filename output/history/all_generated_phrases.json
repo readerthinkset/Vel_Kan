@@ -9568,7 +9568,28 @@
       "transliteration": "Nānu sadā ninnаgagi huridumbuستtēne.",
       "category": "Friendship",
       "generated_at": "2026-12-25T17:05:09.913489"
+    },
+    {
+      "english": "Thank you, I truly needed this.",
+      "kannada": "ಧನ್ಯವಾದಗಳು, ನನಗೆ ಇದು ನಿಜಕ್ಕೂ ಬೇಕಿತ್ತು.",
+      "transliteration": "Dhanyavādagaḷu, nanage idu nijavāgi bekittu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T02:10:54.126491"
+    },
+    {
+      "english": "I really appreciate your help today.",
+      "kannada": "ನಿಮ್ಮ ಸಹಾಯಕ್ಕಾಗಿ ನಿಜವಾಗಿಯೂ ಧನ್ಯವಾದಗಳು ಇಂದು.",
+      "transliteration": "Nimmma sahāyakke naijavāgi dhanyavādagaḷu indu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T02:10:54.126503"
+    },
+    {
+      "english": "Thanks for making time for me.",
+      "kannada": "ನನ್ನಿಗಾಗಿ ಸಮಯ ಕೊಟ್ಟುದಕ್ಕೆ ಧನ್ಯವಾದಗಳು.",
+      "transliteration": "Nannāgagi samaya koṭṭudakke dhanyavādagaḷu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T02:10:54.126505"
     }
   ],
-  "last_updated": "2026-12-25T17:05:09.913491"
+  "last_updated": "2026-12-26T02:10:54.126507"
 }
