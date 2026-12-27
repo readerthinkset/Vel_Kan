@@ -9652,7 +9652,28 @@
       "transliteration": "Niyamagaliginta arthakke gamanakoDu.",
       "category": "Growth",
       "generated_at": "2026-12-27T01:21:25.797392"
+    },
+    {
+      "english": "You’ll be okay, just breathe.",
+      "kannada": "ನೀವು ಚೆನ್ನಾಗಿರುತ್ತೀರಾ, ಸ್ವಲ್ಪ ಉಸಿರಾಡಿ.",
+      "transliteration": "Nívu chennāgiruttīrā, swalpa usirāḍi.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T09:42:37.589046"
+    },
+    {
+      "english": "Let good thoughts guide your day.",
+      "kannada": "ಒಳ್ಳೆಯ ಆಲೋಚನೆಗಳು ನಿಮ್ಮ ದಿನವನ್ನು ನಡಿಸಲಿ.",
+      "transliteration": "Oḷḷeya ālōchane-gaḷu nimma dina-vannu naḍisali.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T09:42:37.589057"
+    },
+    {
+      "english": "Take it easy, move one step.",
+      "kannada": "ಸುಮ್ಮನೆ ತೆಗೆದುಕೊಳ್ಳಿ, ಒಂದೇ ಹೆಜ್ಜೆ ಮುಂದಕ್ಕೆ.",
+      "transliteration": "Summane tegedukoḷḷi, onde hejje mundakke.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T09:42:37.589059"
     }
   ],
-  "last_updated": "2026-12-27T01:21:25.797394"
+  "last_updated": "2026-12-27T09:42:37.589061"
 }
