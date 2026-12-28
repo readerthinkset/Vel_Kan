@@ -9736,7 +9736,28 @@
       "transliteration": "Tappige nagisi, matte maata da l i",
       "category": "Motivation",
       "generated_at": "2026-12-28T10:42:24.894750"
+    },
+    {
+      "english": "Relax your grip, feel light.",
+      "kannada": "ನಿಮ್ಮ ಹಿಡಿತ ಸಡಿಲಿಸಿ, ಹಗುರವಾಗಿರಿ.",
+      "transliteration": "Nim'ma hidit sadilisi, haguravagiri.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:39:01.837430"
+    },
+    {
+      "english": "Keep your balance, walk easy.",
+      "kannada": "ನಿಮ್ಮ ಸಮತೋಲನ ಕಾಯ್ದು, ಸುಲಭವಾಗಿ ನಡೆಯಿರಿ.",
+      "transliteration": "Nim'ma samatolana kaay'du, sulabhavagi nadeyiri.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:39:01.837445"
+    },
+    {
+      "english": "Move slowly, keep your center.",
+      "kannada": "ನಿಧಾನವಾಗಿ ಚಲಿಸಿ, ನಿಮ್ಮ ಕೇಂದ್ರ ಕಾಯ್ದುಕೊಳ್ಳಿ.",
+      "transliteration": "Nidanavagi chalisಿ, nim'ma kendra kaay'dukolli.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:39:01.837447"
     }
   ],
-  "last_updated": "2026-12-28T10:42:24.894752"
+  "last_updated": "2026-12-28T20:39:01.837449"
 }
