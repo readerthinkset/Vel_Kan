@@ -9799,7 +9799,28 @@
       "transliteration": "Bayaviddarū ivāgalē māḍi.",
       "category": "Courage",
       "generated_at": "2026-12-29T10:19:41.646436"
+    },
+    {
+      "english": "Please give me one banana.",
+      "kannada": "ದಯವಿಟ್ಟು ನನಗೆ ಒಂದು ಬಾಳೆಹಣ್ಣು ನೀಡಿ.",
+      "transliteration": "Dayavittu nanage ondu baaléhannu kodi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T17:44:26.267938"
+    },
+    {
+      "english": "I need two cups of coffee, please.",
+      "kannada": "ದಯವಿಟ್ಟು ನನಗೆ ಎರಡು ಕಾಫಿ ಕಪ್ ಬೇಕು.",
+      "transliteration": "Dayavittu nanage eradu kaapi kap beku.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T17:44:26.267948"
+    },
+    {
+      "english": "Can I get three more laddus?",
+      "kannada": "ಮತ್ತೆ ಮೂರು ಲಡ್ಡುಗಳು ಕೊಡಬಹುದಾ?",
+      "transliteration": "Matte mooru laddus kodabahuda?",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T17:44:26.267950"
     }
   ],
-  "last_updated": "2026-12-29T10:19:41.646438"
+  "last_updated": "2026-12-29T17:44:26.267952"
 }
