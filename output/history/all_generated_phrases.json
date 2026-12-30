@@ -9820,7 +9820,28 @@
       "transliteration": "Matte mooru laddus kodabahuda?",
       "category": "Numbers",
       "generated_at": "2026-12-29T17:44:26.267950"
+    },
+    {
+      "english": "I’m getting better with each conversation, today.",
+      "kannada": "ಪ್ರತಿ ಸಂಭಾಷಣೆಯಲ್ಲಿ ನಾನು ಉತ್ತಮವಾಗುತ್ತಿದ್ದೇನೆ, ಇಂದು.",
+      "transliteration": "Prati sambhaashaneyalli naanu uttama-vaaguttiddene, indu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T02:35:29.115322"
+    },
+    {
+      "english": "I’ll take my time, and be brave.",
+      "kannada": "ನಾನು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ, ಧೈರ್ಯವಾಗಿರುತ್ತೇನೆ.",
+      "transliteration": "Naanu samaya tegedukolluttene, dhairyavaagirutteene.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T02:35:29.115347"
+    },
+    {
+      "english": "Even my pauses are okay, I continue.",
+      "kannada": "ನನ್ನ ವಿರಾಮಗಳೂ ಸರಿಯೇ, ನಾನು ಮುಂದುವರಿಸುತ್ತೇನೆ.",
+      "transliteration": "Nanna viraamgaloo sariye, naanu mundu-varisuttene.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T02:35:29.115350"
     }
   ],
-  "last_updated": "2026-12-29T17:44:26.267952"
+  "last_updated": "2026-12-30T02:35:29.115351"
 }
