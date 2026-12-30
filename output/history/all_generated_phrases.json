@@ -9862,7 +9862,28 @@
       "transliteration": "Dayavittu dāri tōrisi.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-30T10:10:35.670584"
+    },
+    {
+      "english": "Where is this stop, exactly?",
+      "kannada": "ಈ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ, ನಿಖರವಾಗಿ?",
+      "transliteration": "I nildaana ellide, nikhara vaagi?",
+      "category": "Travel",
+      "generated_at": "2026-12-30T17:28:35.817990"
+    },
+    {
+      "english": "I’m heading to the airport, please.",
+      "kannada": "ನನಗೆ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗಬೇಕು, ದಯವಿಟ್ಟು.",
+      "transliteration": "Nanage vimāna nildaāṇakke hogabēku, dayavittu.",
+      "category": "Travel",
+      "generated_at": "2026-12-30T17:28:35.818007"
+    },
+    {
+      "english": "Does this bus stop near downtown?",
+      "kannada": "ಈ ಬಸ್‌ ಡೌನ್‌ಟೌನ್ ಹತ್ತಿರ ನಿಲ್ಲುತ್ತದೆಯೇ?",
+      "transliteration": "I bas daunṭaun hattira nilluttadeyā?",
+      "category": "Travel",
+      "generated_at": "2026-12-30T17:28:35.818009"
     }
   ],
-  "last_updated": "2026-12-30T10:10:35.670586"
+  "last_updated": "2026-12-30T17:28:35.818012"
 }
