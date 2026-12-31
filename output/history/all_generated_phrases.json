@@ -9925,7 +9925,28 @@
       "transliteration": "Nanu illiddini, nanage chennigade.",
       "category": "Inner Peace",
       "generated_at": "2026-12-31T10:01:51.153351"
+    },
+    {
+      "english": "It’s okay, I forgive you for real.",
+      "kannada": "ಸರಿ, ನಿಜವಾಗಿಯೂ ನಿನ್ನನ್ನು ಕ್ಷಮಿಸುತ್ತೇನೆ.",
+      "transliteration": "Sari, nijavāgi ninnannu kshamisuttēne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T17:43:52.577058"
+    },
+    {
+      "english": "Thank you for apologizing, I’m good.",
+      "kannada": "ನಿನ್ನ ಕ್ಷಮೆಯಾಚಿಕೆಗೆ ಧನ್ಯವಾದ, ನಾನು ಸರಿಯಿದ್ದೇನೆ.",
+      "transliteration": "Ninna kshmeyāchikeyā dhanyavāda, nānu sariyiddēne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T17:43:52.577074"
+    },
+    {
+      "english": "Let’s set this aside, we’re okay.",
+      "kannada": "ಇದನ್ನು ಬಿಟ್ಟುಬಿಡೋಣ, ನಾವು ಸರಿಯಿದ್ದೇವೆ.",
+      "transliteration": "Idannu bittu biḍōṇa, nāvu sariyiddēve.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-31T17:43:52.577075"
     }
   ],
-  "last_updated": "2026-12-31T10:01:51.153352"
+  "last_updated": "2026-12-31T17:43:52.577077"
 }
