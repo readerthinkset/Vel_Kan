@@ -9946,7 +9946,28 @@
       "transliteration": "Idannu bittu biḍōṇa, nāvu sariyiddēve.",
       "category": "Forgiveness",
       "generated_at": "2026-12-31T17:43:52.577075"
+    },
+    {
+      "english": "Mother, please, I need you.",
+      "kannada": "ಅಮ್ಮಾ, ದಯವಿಟ್ಟು, ನನಗೆ ನಿಮ್ಮ ಅಗತ್ಯ.",
+      "transliteration": "Ammaa, dayavittu, nanage nimma avashyakathe.",
+      "category": "Family Terms",
+      "generated_at": "2027-01-01T02:36:39.989476"
+    },
+    {
+      "english": "Dad, can we talk later, please?",
+      "kannada": "ಅಪ್ಪಾ, ದಯವಿಟ್ಟು ನಂತರ ಮಾತನಾಡಬಹುದಾ?",
+      "transliteration": "Appaa, dayavittu nantara maathadabahudaa?",
+      "category": "Family Terms",
+      "generated_at": "2027-01-01T02:36:39.989492"
+    },
+    {
+      "english": "Grandma, tell me one more story.",
+      "kannada": "ಅಜ್ಜಿ, ಇನ್ನೊಂದು ಕಥೆ ಹೇಳಿ.",
+      "transliteration": "Ajji, innondu kathe heḷi.",
+      "category": "Family Terms",
+      "generated_at": "2027-01-01T02:36:39.989494"
     }
   ],
-  "last_updated": "2026-12-31T17:43:52.577077"
+  "last_updated": "2027-01-01T02:36:39.989496"
 }
