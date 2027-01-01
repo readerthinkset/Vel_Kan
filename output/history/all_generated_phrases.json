@@ -9967,7 +9967,28 @@
       "transliteration": "Ajji, innondu kathe heḷi.",
       "category": "Family Terms",
       "generated_at": "2027-01-01T02:36:39.989494"
+    },
+    {
+      "english": "I want to help, in small ways.",
+      "kannada": "ನಾನು ಚಿಕ್ಕ ರೀತಿಯಲ್ಲಿ ಸಹಾಯ ಮಾಡಬೇಕು.",
+      "transliteration": "Nānu chikka rītiyalli sahāya māḍabēku.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T10:32:44.489045"
+    },
+    {
+      "english": "I speak clearly, so people understand me.",
+      "kannada": "ನಾನು ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡುತ್ತೇನೆ, ಎಲ್ಲರೂ ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳಲು.",
+      "transliteration": "Nānu spashṭavāgi mātāḍuttēne, ellāru arthamāḍikoḷḷalu.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T10:32:44.489057"
+    },
+    {
+      "english": "I listen well, before I reply.",
+      "kannada": "ನಾನು ಪ್ರತಿಕ್ರಿಯಿಸುವ ಮೊದಲು ಚೆನ್ನಾಗಿ ಕೇಳುತ್ತೇನೆ.",
+      "transliteration": "Nānu pratikriyisuvā munche chennāgi kēḷuttēne.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T10:32:44.489059"
     }
   ],
-  "last_updated": "2027-01-01T02:36:39.989496"
+  "last_updated": "2027-01-01T10:32:44.489061"
 }
