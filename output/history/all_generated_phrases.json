@@ -9988,7 +9988,28 @@
       "transliteration": "Nānu pratikriyisuvā munche chennāgi kēḷuttēne.",
       "category": "Purpose",
       "generated_at": "2027-01-01T10:32:44.489059"
+    },
+    {
+      "english": "You’re doing great, keep going.",
+      "kannada": "ನೀನು ಚೆನ್ನಾಗಿ ಮಾಡ್ತಾ ಇದ್ದೀಯ, ಮುಂದುವರಿಸು.",
+      "transliteration": "Neenu chennagi maadta iddiyaa, munduvarisu",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T17:57:08.446228"
+    },
+    {
+      "english": "Can I help you with that?",
+      "kannada": "ಅದರಲ್ಲಿ ನಿನಗೆ ಸಹಾಯ ಮಾಡಬಹುದಾ?",
+      "transliteration": "Adalli ninage sahaaya maadabahudaa",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T17:57:08.446239"
+    },
+    {
+      "english": "I hear you, that’s hard.",
+      "kannada": "ನಾನು ನಿನ್ನ ಮಾತು ಕೇಳಿದೆ, ಕಷ್ಟ ಇದೆ.",
+      "transliteration": "Naanu ninna maatu kelide, kashta ide",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T17:57:08.446241"
     }
   ],
-  "last_updated": "2027-01-01T10:32:44.489061"
+  "last_updated": "2027-01-01T17:57:08.446243"
 }
